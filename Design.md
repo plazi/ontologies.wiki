@@ -1,5 +1,4 @@
 
-
 ### Background:
 
 
@@ -29,5 +28,4 @@ Develop a method to represent the data available in treatments in RDF, using as 
 ### Design 
 
 ### Related Resources
-The TDWG Taxon Concept Transfer Scheme [TCS](http://www.tdwg.org/standards/117/) is an approved albeit little used XML Schema for Taxon Concept structure and attributes. It will probably be re-examined and possible refashioned as an OWL ontology.
-
+The TDWG Taxon Concept Transfer Scheme [TCS](http://www.tdwg.org/standards/117/) is an approved albeit little used XML Schema for Taxon Concept structure and attributes. It will probably be re-examined and possible refashioned as an OWL ontology. See especially [**this tdwg-rdf thread**](https://code.google.com/p/tdwg-rdf/wiki/TCSthread).
