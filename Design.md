@@ -1,0 +1,31 @@
+
+
+
+### Background:
+
+
+Treatments are distinct, formal descriptions of taxa which are rich in citations to other objects and concepts (increasingly identified formally) of interest to the biodiversity. As a node of dense relations to other obejcts, treatments may be usefully represented as a graph using RDF.
+
+Some frequently cited objects:
+
+ - Prior Treatments
+ - Materials: Specimens, DNA sequences, etc…
+     - collection event
+         - date
+         - location (country, province, locality, often geocoded)
+         - collector
+     - deposition
+        - institution
+        - ID
+ - Taxon Names
+ - Publications
+ - Traits
+ 
+### Objective:
+
+Develop a method to represent the data available in treatments in RDF, using as much as possible existing ontologies/vocabularies, creating terms/concepts in a "Treatment Ontology" where there is need. Such an RDF representation would be returned by Plazi when its http URIs for treatments are dereferenced and a RDF serialization is requested by the user agent.
+
+### Competency Questions
+
+### Design 
+
