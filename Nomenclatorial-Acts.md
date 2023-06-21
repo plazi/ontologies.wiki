@@ -21,7 +21,7 @@ Tree after:
 * * Lucidella evasiana sublaevis H. B. Baker, 1934
 
 ***
-Split
+## Split
 
 Description: A new taxon that includes a subset of the individuals of a current taxon. A split act lists the subtaxa (if any) and specimens (if any) belonging to the new taxon.
 Note: A split into two new taxa should be expressed combining a Split and a Rename Act.
