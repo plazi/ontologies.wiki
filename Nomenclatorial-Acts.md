@@ -36,7 +36,7 @@ Tree before:
 
 
 Tree after:
-* Lucidella evasiana (F. Miller, 2023)
-* * Lucidella evasiana adamsiana (L. Pfeiffer, 1849)
+* Lucidella adamsiana (F. Miller, 2023)
+* * Lucidella adamsiana adamsiana (L. Pfeiffer, 1849)
 * Lucidella subsiana (Gmuer, 2023)
 * * Lucidella subsiana sublaevis H. B. Baker, 1934
