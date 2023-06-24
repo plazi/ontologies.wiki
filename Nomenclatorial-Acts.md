@@ -27,3 +27,16 @@ Description: A new taxon that includes a subset of the individuals of a current 
 Note: A split into two new taxa should be expressed combining a Split and a Rename Act.
 
 Example
+
+
+Tree before:
+* Lucidella adamsiana (L. Pfeiffer, 1849)
+* * Lucidella adamsiana adamsiana (L. Pfeiffer, 1849)
+* * Lucidella adamsiana sublaevis H. B. Baker, 1934
+
+
+Tree after:
+* Lucidella evasiana (F. Miller, 2023)
+* * Lucidella evasiana adamsiana (L. Pfeiffer, 1849)
+* Lucidella subsiana (Gmuer, 2023)
+* * Lucidella subsiana sublaevis H. B. Baker, 1934
